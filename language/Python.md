@@ -27,6 +27,6 @@ type | rule
 package | all lowercase names
 class | CapWords
 exception | CapWords, and add suffix "Error"
-function | lowercase, with words separated by underscores
-instance variables | lowercase, with words separated by underscores
+function | lowercase, and words separated by underscores
+instance variables | lowercase, and words separated by underscores
 non-public | use one leading underscore

@@ -1,9 +1,6 @@
-# My format rules
+# Note
 
-## Languages
-+ [Markdown](Markdown)
-+ [Python](Python)
+## Format
+[Format](Format)
 
-## Others
-+ [GitHub](GitHub)
-+ [FileSystem](FileSystem)
+-> [wiki](https://github.com/suzuki-hoge/note)
